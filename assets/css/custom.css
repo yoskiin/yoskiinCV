@@ -1,0 +1,247 @@
+:root {
+    --default-font: Verdana, sans-serif;
+    --heading-font: "Trebuchet MS", sans-serif;
+    --nav-font: Verdana, sans-serif;
+    --heading-color: #6a09cb;
+}
+
+    h1, h2, h3, h4, h5, h6 {
+    letter-spacing: 1px;
+    font-weight: 700;
+    }
+
+    .hero .hero-content h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    }
+
+    .hero .hero-content h1 .highlight,
+    .hero .hero-content h2,
+    .hero .hero-content h2 .typed {
+        color: #813fc4;
+    }
+
+
+    .section-title h2 {
+        font-size: 42px;
+        font-weight: 700;
+    }
+
+main p {
+    font-family: Verdana, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.hero .hero-content p,
+.section-title p,
+.about .intro-content p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #9271b3;
+}
+
+.hero .hero-actions .btn {
+    border-radius: 10px;
+    padding: 14px 28px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.hero .hero-actions .btn.btn-primary {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+    color: white;
+}
+
+.hero .hero-actions .btn.btn-outline {
+    background-color: transparent;
+    border-color: #a78bfa;
+    color: #a78bfa;
+}
+
+.hero .hero-actions .btn.btn-primary:hover,
+.hero .hero-actions .btn.btn-outline:hover {
+    background: #6d28d9;
+    border-color: #6d28d9;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #7c3aed66;
+}
+
+.hero .hero-actions .btn.btn-primary:active,
+.hero .hero-actions .btn.btn-outline:active {
+    transform: scale(0.95);
+    background: #4c1d95;
+    border-color: #4c1d95;
+    color: white;
+}
+
+a {
+    color: #a78bfa;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ddd6fe;
+}
+
+.services .service-link,
+.about .intro-content .cta-group .link-underline,
+.footer .credits a {
+    color: #a78bfa;
+    text-decoration: underline;
+}
+
+.services .service-link:hover,
+.about .intro-content .cta-group .link-underline:hover,
+.footer .credits a:hover {
+    color: #ddd6fe;
+}
+
+.hero .social-links a,
+.footer .social-links a,
+.header .header-social-links a {
+    color: #a78bfa;
+}
+
+.hero .social-links a:hover,
+.footer .social-links a:hover,
+.header .header-social-links a:hover {
+    color: #ffffff;
+    background-color: #7c3aed;
+}
+
+.about {
+padding: 90px 0;
+}
+
+.about .intro-content {
+    margin-bottom: 30px;
+    padding: 25px;
+    background-color: #1c2530;
+    border: 1px solid #7c3aed;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(124, 58, 237, 0.2);
+}
+    
+.about .intro-content .cta-group .btn-ghost {
+    background-color: #7c3aed;
+    border: 2px solid #7c3aed;
+    border-radius: 10px;
+    color: white;
+    padding: 14px 28px;
+    font-weight: 700;
+}
+
+.about .intro-content .cta-group .btn-ghost:hover {
+    background-color: #6d28d9;
+    border-color: #6d28d9;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.about .intro-content .cta-group .btn-ghost:active {
+    background-color: #4c1d95;
+    transform: scale(0.95);
+}
+
+
+.resume {
+    padding: 90px 0;
+}
+
+.resume .education-item,
+.resume .experience-item {
+    margin-bottom: 30px;
+    padding: 25px;
+    background-color: #1c2530;
+    border: 1px solid #7c3aed;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(124, 58, 237, 0.2);
+}
+
+
+.portfolio {
+    padding: 90px 0;
+}
+
+.portfolio .portfolio-card {
+    margin-bottom: 20px;
+    border: 1px solid #7c3aed;
+    border-radius: 15px;
+    background-color: #1c2530;
+    box-shadow: 0 5px 20px rgba(124, 58, 237, 0.2);
+    overflow: hidden;
+}
+
+.portfolio .portfolio-card .portfolio-info {
+    padding: 25px;
+}
+
+.skills .skill-box .progress,
+.resume .skill-item .progress {
+    background-color: #302340;
+    height: 14px;
+    border-radius: 5px;
+    border: 1px solid #7c3aed;
+}
+
+.skills .skill-box .progress .progress-bar,
+.resume .skill-item .progress .progress-bar {
+    background: linear-gradient(90deg, #7c3aed, #c4b5fd);
+    border-radius: 4px;
+    box-shadow: 0 0 8px #7c3aed;
+}
+
+.resume .skill-item .progress .progress-bar::after {
+    color: #c4b5fd;
+}
+
+/* Component 2 - Back to top button */
+.scroll-top {
+    background-color: #7c3aed;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    border: 2px solid #a78bfa;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+}
+
+.scroll-top i {
+    font-size: 28px;
+    color: white;
+}
+
+.scroll-top:hover {
+    background-color: #6d28d9;
+}
+
+
+:root {
+    --heading-color: #c4b5fd;
+    --default-color: #e7f2f7;
+    --accent-color: #a78bfa;
+}
+
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6,
+.hero .hero-content h1 .highlight,
+.hero .hero-content h2,
+.hero .hero-content h2 .typed {
+    color: #c4b5fd;
+}
+
+
+main p,
+.hero .hero-content p,
+.about .intro-content p,
+.section-title p,
+.skills .skill-box p {
+    color: #e7f2f7;
+    opacity: 1;
+    line-height: 1.8;
+}
