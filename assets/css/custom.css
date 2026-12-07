@@ -245,3 +245,113 @@ main p,
     opacity: 1;
     line-height: 1.8;
 }
+
+
+
+.services-page main .mt-5 > ul {
+    list-style: none;
+    padding-left: 25px;
+}
+
+.services-page main .mt-5 > ul > li {
+    margin-bottom: 12px;
+}
+
+.services-page main .mt-5 > ul > li::before {
+    content: "◆";
+    color: #a78bfa;
+    margin-right: 12px;
+}
+
+
+
+.services-page main .mt-5 > ol {
+    list-style: none;
+    counter-reset: steps;
+    padding-left: 25px;
+}
+
+.services-page main .mt-5 > ol > li {
+    counter-increment: steps;
+    margin-bottom: 15px;
+}
+
+.services-page main .mt-5 > ol > li::before {
+    content: counter(steps);
+    display: inline-block;
+    background-color: #7c3aed;
+    color: white;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    margin-right: 12px;
+    font-weight: bold;
+}
+
+
+
+.services-page main .mt-5 > ol ul {
+    list-style: none;
+    margin-top: 12px;
+    margin-left: 20px;
+    padding-left: 15px;
+    border-left: 2px solid #a78bfa;
+}
+
+.services-page main .mt-5 > ol ul li {
+    margin-bottom: 8px;
+    color: #c4b5fd;
+}
+
+.services-page main .mt-5 > ol ul li::before {
+    content: "➜";
+    margin-right: 10px;
+}
+
+/* COMPLEMENTARY TASK 2 - Table styling */
+
+/* General table style */
+.services-page .table {
+    width: 90%;
+    margin: 30px auto;
+    border-color: #7c3aed;
+    text-align: center;
+}
+
+
+.services-page .table thead th {
+    background-color: #7c3aed;
+    color: white;
+    padding: 18px;
+    font-weight: 700;
+}
+
+
+.services-page .table tbody td {
+    color: #e7f2f7;
+    padding: 16px;
+    vertical-align: middle;
+}
+
+
+.services-page .table tbody tr:nth-child(odd) td {
+    background-color: #1c2530;
+}
+
+
+.services-page .table tbody tr:nth-child(even) td {
+    background-color: #302340;
+}
+
+
+.services-page .table tbody tr:hover td {
+    background-color: #4c1d95;
+    color: white;
+}
+
+.services-page .services > .mt-5 h3 {
+    text-align: center;
+    margin-bottom: 25px;
+}
