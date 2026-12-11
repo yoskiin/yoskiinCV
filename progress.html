@@ -87,19 +87,19 @@
     <div class="info-card">
         <i class="bi bi-lightning-charge"></i>
         <h4>Total XP</h4>
-        <span>130 XP</span>
+        <span id="total-xp">130 XP</span>
     </div>
 
     <div class="info-card">
         <i class="bi bi-star"></i>
         <h4>Level</h4>
-        <span>Level 2</span>
+        <span id="level">Level 2</span>
     </div>
 
     <div class="info-card">
         <i class="bi bi-trophy"></i>
         <h4>Rank</h4>
-        <span>Trainee</span>
+        <span id="rank">Trainee</span>
     </div>
 
 </div>
@@ -107,18 +107,18 @@
 
 <div class="xp-progress">
 
-    <h4>Progress to Level 3</h4>
+    <h4 id="progress-title">Progress to Level 3</h4>
 
     <div class="xp-progress-info">
-        <span>130 / 150 XP</span>
-        <span>86.67%</span>
+        <span id="xp-info">130 / 150 XP</span>
+        <span id="xp-percentage">80%</span>
     </div>
 
     <div class="xp-progress-bar">
-        <div class="xp-progress-fill"></div>
+        <div class="xp-progress-fill" id="xp-fill"></div>
     </div>
 
-    <p>20 XP remaining to reach Specialist rank.</p>
+    <p id="xp-remaining">20 XP remaining to reach Specialist rank.</p>
 
 </div>
 
@@ -129,19 +129,19 @@
     <div class="stat-card">
         <i class="bi bi-list-task"></i>
         <h4>Total Skills</h4>
-        <span>6</span>
+        <span id="total-skills">6</span>
     </div>
 
     <div class="stat-card">
         <i class="bi bi-check-circle"></i>
         <h4>Completed Skills</h4>
-        <span>2</span>
+        <span id="completed-skills">2</span>
     </div>
 
     <div class="stat-card">
         <i class="bi bi-pie-chart"></i>
         <h4>Completion Rate</h4>
-        <span>33.33%</span>
+        <span id="completion-rate">33.33%</span>
     </div>
 
 </div>
@@ -149,58 +149,19 @@
 
             <div class="kanban-board">
 
-                <!-- Planned -->
-                <div class="kanban-column planned">
-                    <h4>Planned</h4>
+    <div class="kanban-column planned" id="planned">
+        <h4>Planned</h4>
+    </div>
 
-                    <div class="skill-card">
-                        <h5>Machine Learning</h5>
-                        <p>Status: Planned</p>
-                        <span class="xp">80 XP</span>
-                    </div>
+    <div class="kanban-column in-progress" id="in-progress">
+        <h4>In Progress</h4>
+    </div>
 
-                    <div class="skill-card">
-                        <h5>Computer Vision</h5>
-                        <p>Status: Planned</p>
-                        <span class="xp">60 XP</span>
-                    </div>
-                </div>
+    <div class="kanban-column completed" id="completed">
+        <h4>Completed</h4>
+    </div>
 
-                <!-- In Progress -->
-                <div class="kanban-column in-progress">
-                    <h4>In Progress</h4>
-
-                    <div class="skill-card">
-                        <h5>Data Structures</h5>
-                        <p>Status: In Progress</p>
-                        <span class="xp">60 XP</span>
-                    </div>
-
-                    <div class="skill-card">
-                        <h5>MATLAB</h5>
-                        <p>Status: In Progress</p>
-                        <span class="xp">50 XP</span>
-                    </div>
-                </div>
-
-                <!-- Completed -->
-                <div class="kanban-column completed">
-                    <h4>Completed</h4>
-
-                    <div class="skill-card">
-                        <h5>Python</h5>
-                        <p>Status: Completed</p>
-                        <span class="xp">70 XP</span>
-                    </div>
-
-                    <div class="skill-card">
-                        <h5>HTML &amp; CSS</h5>
-                        <p>Status: Completed</p>
-                        <span class="xp">60 XP</span>
-                    </div>
-                </div>
-
-            </div>
+</div>
 
         </div>
 
@@ -251,6 +212,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/progress.js"></script>
 
 </body>
 
