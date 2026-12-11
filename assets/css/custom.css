@@ -196,7 +196,6 @@ padding: 90px 0;
     color: #c4b5fd;
 }
 
-/* Component 2 - Back to top button */
 .scroll-top {
     background-color: #7c3aed;
     width: 50px;
@@ -310,9 +309,6 @@ main p,
     margin-right: 10px;
 }
 
-/* COMPLEMENTARY TASK 2 - Table styling */
-
-/* General table style */
 .services-page .table {
     width: 90%;
     margin: 30px auto;
@@ -356,7 +352,6 @@ main p,
     margin-bottom: 25px;
 }
 
-/* LAB 10 - TASK 2 - Skill Kanban Board */
 
 .kanban-board {
     display: grid;
@@ -365,7 +360,6 @@ main p,
     margin-top: 30px;
 }
 
-/* Kanban columns */
 .kanban-column {
     background-color: #1c2530;
     padding: 20px;
@@ -378,7 +372,6 @@ main p,
     margin-bottom: 20px;
 }
 
-/* Skill cards */
 .skill-card {
     background-color: #101a20;
     padding: 20px;
@@ -397,7 +390,7 @@ main p,
     margin-bottom: 10px;
 }
 
-/* Experience points */
+
 .skill-card .xp {
     background-color: #7c3aed;
     color: white;
@@ -406,7 +399,6 @@ main p,
     font-weight: bold;
 }
 
-/* Category colors */
 .planned .skill-card {
     border-left: 4px solid #94a3b8;
 }
@@ -426,8 +418,6 @@ main p,
     }
 }
 
-
-/* LAB 10 - TASK 3 - Experience, level and rank */
 
 .player-info {
     display: flex;
@@ -463,7 +453,6 @@ main p,
     color: #c4b5fd;
 }
 
-/* LAB 10 - TASK 4 - Experience Progress Bar */
 
 .xp-progress {
     background-color: #1c2530;
@@ -503,7 +492,6 @@ main p,
     font-size: 14px;
 }
 
-/* LAB 10 - TASK 5 - Skill Progress Statistics */
 
 .skill-statistics {
     display: grid;
@@ -675,4 +663,73 @@ main p,
     --nav-color: #e7f2f7;
     --nav-hover-color: #a78bfa;
     --nav-dropdown-hover-color: #a78bfa;
+}
+
+
+
+
+
+
+
+#feedback-form label {
+    display: block;
+    color: #c4b5fd;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+#feedback-form .form-control {
+    background-color: #101a20;
+    color: #e7f2f7;
+    border: 1px solid #a78bfa;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+#feedback-form .form-control:focus {
+    border-color: #c4b5fd;
+    box-shadow: 0 0 8px #7c3aed;
+}
+
+#feedback-form .form-control::placeholder {
+    color: #9ca3af;
+}
+
+#submitBtn,
+#clearBtn {
+    background-color: #7c3aed;
+    color: white;
+    padding: 12px 30px;
+    border: 1px solid #a78bfa;
+    border-radius: 10px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+#submitBtn:hover:not(:disabled),
+#clearBtn:hover {
+    background-color: #6d28d9;
+}
+
+#submitBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#feedback-form .invalid {
+    border: 2px solid #ff5555;
+}
+
+.error-text {
+    color: #ff7777;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+#form-results:not(:empty) {
+    background-color: #101a20;
+    border: 1px solid #7c3aed;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
 }
